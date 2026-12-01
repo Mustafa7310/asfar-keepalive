@@ -1,0 +1,1 @@
+{"name":"keepalive","on":{"schedule":[{"cron":"17 6 * * *"}],"workflow_dispatch":{}},"jobs":{"ping":{"runs-on":"ubuntu-latest","steps":[{"name":"ping Supabase catalog (public read)","run":"curl -fsS --retry 3 -H 'apikey: sb_publishable_Fm13Kh1JH2l3Ps37tTtRgw_D4lgs5e8' 'https://axlrmihuvzfoeyfsuzqt.supabase.co/rest/v1/catalog_revisions?select=id&limit=1'"}]}}}
